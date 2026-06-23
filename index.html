@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Makers Meet | Creative Workshops in Salem, Tamil Nadu</title>
+  <meta name="description" content="The Makers Meet — A creative space in Salem where makers and dreamers come together for workshops, events, and pop-ups. Founded by Kavya. Join our community!">
+  <meta name="keywords" content="creative workshops, Salem, Tamil Nadu, tufting, art workshops, craft events, makers community, The Makers Meet">
+  <meta name="author" content="The Makers Meet">
+  <meta property="og:title" content="The Makers Meet | Creative Workshops in Salem">
+  <meta property="og:description" content="A Space where creativity, community and fun come together. Workshops, Events & Pop-ups in Salem.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1A1A1A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">THE <span>MAKERS</span> MEET</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- ========== CURSOR CANVAS ========== -->
+  <canvas id="cursorCanvas"></canvas>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-mark">TMM</div>
+        <div class="logo-text">THE <span>MAKERS</span> MEET</div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Community</a>
+        <a href="#games">Mind Games</a>
+        <a href="#contact" class="nav-cta">Book Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="paint-stroke paint-stroke-1"></div>
+      <div class="paint-stroke paint-stroke-2"></div>
+      <div class="paint-stroke paint-stroke-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">✨ Bringing Makers & Dreamers Together</p>
+      <h1 class="hero-title">
+        <span class="line-1">THE</span>
+        <span class="line-2">MAKERS</span>
+        <span class="line-3">MEET</span>
+      </h1>
+      <p class="hero-tagline">Workshops · Events · Pop-ups · Salem</p>
+      <div class="hero-buttons">
+        <a href="#workshops" class="btn btn-primary">
+          Explore Workshops
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#about" class="btn btn-outline">Meet Kavya</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="about-decor about-decor-1">✂</div>
+    <div class="about-decor about-decor-2">🎨</div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <span class="section-label">The Story Behind</span>
+          <h2 class="section-title">Hi, This is<br><span class="about-name">Kavya</span></h2>
+          <p>From the House of The Makers Meet. As a mom to a one-year-old, I craved something just for me — something creative, purposeful, and community-driven.</p>
+          <p>That spark led to The Makers Meet — a space where people connect, create, and celebrate the joy of learning together. What started as a small dream in Salem has blossomed into a vibrant community of makers and dreamers.</p>
+          <p>Every workshop we host is designed to spark joy, ignite creativity, and build lasting connections. Whether you're tufting your first rug or painting your first canvas, you belong here.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-count="300">0</span>
+              <span class="stat-label">Happy Makers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="15">0</span>
+              <span class="stat-label">Workshops</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Art Forms</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image reveal-right">
+          <div class="about-image-wrapper">
+            <img src="images/kavya-founder.jpg" alt="Kavya — Founder of The Makers Meet" id="aboutImage">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WORKSHOPS ========== -->
+  <section class="workshops" id="workshops">
+    <div class="container">
+      <div class="workshops-header reveal">
+        <span class="section-label">What We Create</span>
+        <h2 class="section-title">Our Workshops</h2>
+        <p class="section-subtitle">Hands-on creative experiences designed to unleash your inner artist. No experience needed — just bring your curiosity!</p>
+      </div>
+      <div class="workshop-grid">
+        <!-- Card 1: Tufting -->
+        <div class="workshop-card reveal" style="transition-delay: 0.1s">
+          <div class="workshop-card-inner">
+            <div class="workshop-card-front">
+              <img src="images/workshop-tufting.jpg" alt="Tufting Workshop">
+              <div class="card-content">
+                <div class="card-emoji">🧶</div>
+                <h3 class="card-title">Tufting Workshop</h3>
+                <p class="card-meta">Most Popular ✨</p>
+              </div>
+            </div>
+            <div class="workshop-card-back">
+              <div class="card-emoji">🧶</div>
+              <h3 class="card-title">Tufting Workshop</h3>
+              <p class="card-desc">Tuft your imagination into reality! Create your own plush rugs, wall hangings, and textile art with professional tufting guns.</p>
+              <div class="card-details">
+                <div class="card-detail">
+                  <span class="card-detail-label">Duration</span>
+                  <span class="card-detail-value">3-4 Hours</span>
+                </div>
+                <div class="card-detail">
+                  <span class="card-detail-label">Group Size</span>
+                  <span class="card-detail-value">8-12 People</span>
+                </div>
+                <div class="card-detail">
+                  <span class="card-detail-label">Level</span>
+                  <span class="card-detail-value">Beginner Friendly</span>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Art & Paint -->
+        <div class="workshop-card reveal" style="transition-delay: 0.2s">
+          <div class="workshop-card-inner">
+            <div class="workshop-card-front">
+              <img src="images/workshop-art.jpg" alt="Art & Paint Workshop">
+              <div class="card-content">
+                <div class="card-emoji">🎨</div>
+                <h3 class="card-title">Art & Paint Night</h3>
+                <p class="card-meta">Express Yourself 🖌️</p>
+              </div>
+            </div>
+            <div class="workshop-card-back">
+              <div class="card-emoji">🎨</div>
+              <h3 class="card-title">Art & Paint Night</h3>
+              <p class="card-desc">Sip, paint, and create! Our guided paint nights are perfect for friends, dates, or solo creative adventures. All materials provided.</p>
+              <div class="card-details">
+                <div class="card-detail">
+                  <span class="card-detail-label">Duration</span>
+                  <span class="card-detail-value">2-3 Hours</span>
+                </div>
+                <div class="card-detail">
+                  <span class="card-detail-label">Group Size</span>
+                  <span class="card-detail-value">10-15 People</span>
+                </div>
+                <div class="card-detail">
+                  <span class="card-detail-label">Level</span>
+                  <span class="card-detail-value">All Levels</span>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Craft & DIY -->
+        <div class="workshop-card reveal" style="transition-delay: 0.3s">
+          <div class="workshop-card-inner">
+            <div class="workshop-card-front">
+              <img src="images/workshop-craft.jpg" alt="Craft & DIY Workshop">
+              <div class="card-content">
+                <div class="card-emoji">✂️</div>
+                <h3 class="card-title">Craft & DIY</h3>
+                <p class="card-meta">Make It Yours 🪄</p>
+              </div>
+            </div>
+            <div class="workshop-card-back">
+              <div class="card-emoji">✂️</div>
+              <h3 class="card-title">Craft & DIY</h3>
+              <p class="card-desc">From resin art to candle making, our DIY workshops let you craft unique pieces you'll treasure forever. Perfect for gifting!</p>
+              <div class="card-details">
+                <div class="card-detail">
+                  <span class="card-detail-label">Duration</span>
+                  <span class="card-detail-value">2-3 Hours</span>
+                </div>
+                <div class="card-detail">
+                  <span class="card-detail-label">Group Size</span>
+                  <span class="card-detail-value">8-10 People</span>
+                </div>
+                <div class="card-detail">
+                  <span class="card-detail-label">Level</span>
+                  <span class="card-detail-value">Beginner Friendly</span>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="gallery-header reveal">
+        <span class="section-label">Our Creative Moments</span>
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-subtitle">Snapshots of joy, creativity, and community from our workshops and events.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" style="transition-delay:0.05s">
+          <img src="images/gallery-1.jpg" alt="Workshop moment — creative tufting session">
+          <div class="gallery-overlay">Tufting Magic ✨</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.1s">
+          <img src="images/gallery-2.jpg" alt="Community members painting together">
+          <div class="gallery-overlay">Paint & Create 🎨</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.15s">
+          <img src="images/gallery-3.jpg" alt="Handmade crafts on display">
+          <div class="gallery-overlay">Handmade Love 💛</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.2s">
+          <img src="images/gallery-4.jpg" alt="Group photo at The Makers Meet workshop">
+          <div class="gallery-overlay">The Makers Family 🧡</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.25s">
+          <img src="images/gallery-5.jpg" alt="Close-up of beautiful tufted art">
+          <div class="gallery-overlay">Art in Detail 🔍</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.3s">
+          <img src="images/gallery-6.jpg" alt="Participants showing their finished creations">
+          <div class="gallery-overlay">Proud Creators 🌟</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.35s">
+          <img src="images/gallery-7.jpg" alt="Workshop materials and setup">
+          <div class="gallery-overlay">Ready to Create 🛠️</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.4s">
+          <img src="images/gallery-8.jpg" alt="Fun moments at the creative workshop">
+          <div class="gallery-overlay">Good Vibes Only ✌️</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+      <img src="" alt="Gallery fullscreen view" id="lightboxImg">
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <span class="section-label">Community Love</span>
+        <h2 class="section-title">What Our Makers Say</h2>
+        <p class="section-subtitle">Real stories from real people who found their creative spark at The Makers Meet.</p>
+      </div>
+    </div>
+    <div class="testimonials-track-wrapper">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <!-- Set 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Best creative experience I've had in Salem! The tufting workshop was so much fun, and Kavya made everyone feel welcome. Can't wait for the next one!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <p class="testimonial-name">Shreya Ravikumar</p>
+              <p class="testimonial-role">Tufting Workshop Attendee</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">I went with zero art skills and came out with a gorgeous painting! The vibe was incredible — music, laughter, and pure creativity. Highly recommend!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <p class="testimonial-name">Aghan Prabhu</p>
+              <p class="testimonial-role">Paint Night Participant</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">As a working professional, The Makers Meet gave me a creative outlet I didn't know I needed. It's more than workshops — it's a community!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">V</div>
+            <div>
+              <p class="testimonial-name">Viswa Agatiya</p>
+              <p class="testimonial-role">Regular Workshop Member</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Brought my daughter to the craft workshop and we both had the time of our lives. Kavya's energy is contagious! Salem needed this space.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">M</div>
+            <div>
+              <p class="testimonial-name">Meena Rajan</p>
+              <p class="testimonial-role">Parent & Maker</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">The attention to detail in every workshop is amazing. From the materials to the ambiance, everything is thoughtfully curated. 10/10!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <p class="testimonial-name">Surya Prakash</p>
+              <p class="testimonial-role">DIY Workshop Fan</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">I've attended 4 workshops now and each one has been unique and amazing. The Makers Meet isn't just a workshop space — it's where creativity comes alive!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">D</div>
+            <div>
+              <p class="testimonial-name">Deepika Nair</p>
+              <p class="testimonial-role">Community Member</p>
+            </div>
+          </div>
+        </div>
+        <!-- Duplicate set for infinite scroll -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Best creative experience I've had in Salem! The tufting workshop was so much fun, and Kavya made everyone feel welcome. Can't wait for the next one!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <p class="testimonial-name">Shreya Ravikumar</p>
+              <p class="testimonial-role">Tufting Workshop Attendee</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">I went with zero art skills and came out with a gorgeous painting! The vibe was incredible — music, laughter, and pure creativity. Highly recommend!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <p class="testimonial-name">Aghan Prabhu</p>
+              <p class="testimonial-role">Paint Night Participant</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">As a working professional, The Makers Meet gave me a creative outlet I didn't know I needed. It's more than workshops — it's a community!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">V</div>
+            <div>
+              <p class="testimonial-name">Viswa Agatiya</p>
+              <p class="testimonial-role">Regular Workshop Member</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Brought my daughter to the craft workshop and we both had the time of our lives. Kavya's energy is contagious! Salem needed this space.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">M</div>
+            <div>
+              <p class="testimonial-name">Meena Rajan</p>
+              <p class="testimonial-role">Parent & Maker</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">The attention to detail in every workshop is amazing. From the materials to the ambiance, everything is thoughtfully curated. 10/10!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <p class="testimonial-name">Surya Prakash</p>
+              <p class="testimonial-role">DIY Workshop Fan</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">I've attended 4 workshops now and each one has been unique and amazing. The Makers Meet isn't just a workshop space — it's where creativity comes alive!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">D</div>
+            <div>
+              <p class="testimonial-name">Deepika Nair</p>
+              <p class="testimonial-role">Community Member</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MIND GAMES TEASER ========== -->
+  <section class="games-teaser" id="games">
+    <div class="container">
+      <div class="games-header reveal">
+        <span class="section-label">Take a Creative Break</span>
+        <h2 class="section-title">Mind Games Corner 🧩</h2>
+        <p class="section-subtitle">Sharpen your mind with our fun mini-games. Because creativity and play go hand in hand!</p>
+      </div>
+      <div class="games-grid">
+        <div class="game-preview reveal" style="transition-delay: 0.1s">
+          <span class="game-icon">🃏</span>
+          <h3>Memory Match</h3>
+          <p>Flip cards to find matching pairs of craft tools. Test your memory with our creative twist!</p>
+          <a href="games.html#memory" class="btn btn-outline">Play Now</a>
+        </div>
+        <div class="game-preview reveal" style="transition-delay: 0.2s">
+          <span class="game-icon">🎨</span>
+          <h3>Color Mixer</h3>
+          <p>Mix colors like a true artist! Guess what two colors make when blended together.</p>
+          <a href="games.html#color" class="btn btn-outline">Play Now</a>
+        </div>
+        <div class="game-preview reveal" style="transition-delay: 0.3s">
+          <span class="game-icon">🧩</span>
+          <h3>Pattern Puzzle</h3>
+          <p>Complete the creative pattern! Can you spot what comes next in the sequence?</p>
+          <a href="games.html#pattern" class="btn btn-outline">Play Now</a>
+        </div>
+      </div>
+      <div class="games-cta reveal">
+        <a href="games.html" class="btn btn-primary">
+          Enter the Games Corner
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-title">Let's <span>Create</span> Together</h2>
+          <p class="section-subtitle">Ready to unleash your creativity? Book a workshop, plan a private event, or just say hello!</p>
+          <div class="contact-links">
+            <a href="https://wa.me/919940382339" target="_blank" rel="noopener" class="contact-link" id="whatsappLink">
+              <div class="contact-link-icon whatsapp">💬</div>
+              <div class="contact-link-text">
+                <h4>WhatsApp Us</h4>
+                <p>+91 99403 82339</p>
+              </div>
+            </a>
+            <a href="https://instagram.com/the.makers.meet" target="_blank" rel="noopener" class="contact-link" id="instagramLink">
+              <div class="contact-link-icon instagram">📸</div>
+              <div class="contact-link-text">
+                <h4>Follow on Instagram</h4>
+                <p>@the.makers.meet</p>
+              </div>
+            </a>
+            <a href="https://maps.google.com/?q=Salem+Tamil+Nadu" target="_blank" rel="noopener" class="contact-link" id="locationLink">
+              <div class="contact-link-icon location">📍</div>
+              <div class="contact-link-text">
+                <h4>Find Us</h4>
+                <p>Salem, Tamil Nadu, India</p>
+              </div>
+            </a>
+            <a href="mailto:themakersmeet@gmail.com" class="contact-link" id="emailLink">
+              <div class="contact-link-icon email">✉️</div>
+              <div class="contact-link-text">
+                <h4>Email Us</h4>
+                <p>themakersmeet@gmail.com</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal-right">
+          <h3>Book a Workshop 🎨</h3>
+          <form id="contactForm" action="https://wa.me/919940382339" method="get">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+              <label for="workshop">Workshop Interest</label>
+              <select id="workshop">
+                <option value="">Select a workshop</option>
+                <option value="tufting">🧶 Tufting Workshop</option>
+                <option value="paint">🎨 Art & Paint Night</option>
+                <option value="craft">✂️ Craft & DIY</option>
+                <option value="private">🎉 Private Event</option>
+                <option value="other">💡 Other / Custom</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Tell us what you're looking for..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              Send via WhatsApp
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="m22 2-11 11"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="logo-mark">TMM</div>
+            <div class="logo-text">THE <span>MAKERS</span> MEET</div>
+          </a>
+          <p>A space where creativity, community, and fun come together. Based in Salem, Tamil Nadu.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/the.makers.meet" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+            <a href="https://wa.me/919940382339" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="mailto:themakersmeet@gmail.com" aria-label="Email">✉️</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#workshops">Workshops</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Workshops</h4>
+          <ul>
+            <li><a href="#workshops">Tufting</a></li>
+            <li><a href="#workshops">Art & Paint</a></li>
+            <li><a href="#workshops">Craft & DIY</a></li>
+            <li><a href="#workshops">Private Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Fun Stuff</h4>
+          <ul>
+            <li><a href="games.html">Mind Games</a></li>
+            <li><a href="games.html#memory">Memory Match</a></li>
+            <li><a href="games.html#color">Color Mixer</a></li>
+            <li><a href="games.html#pattern">Pattern Puzzle</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 The Makers Meet. Made with 🧡 in Salem.</p>
+        <p>Designed for <a href="https://instagram.com/the.makers.meet" target="_blank" rel="noopener">@the.makers.meet</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
